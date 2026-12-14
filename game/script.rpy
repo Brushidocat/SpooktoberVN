@@ -641,7 +641,7 @@ label mainhall_End:
 
 
 
-default haveGem = False 
+default hasGem = False 
 default bookcaseCode = "69463"
 define bookcaseCode_try = ""
 default endRoute = ""
